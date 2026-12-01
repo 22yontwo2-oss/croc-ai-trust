@@ -1,0 +1,42 @@
+{
+  "v": 1,
+  "scheme": "croc-founder-verify-v1",
+  "founder": {
+    "name": "CROC AI 创始人（老大）",
+    "employee_id": "CRO-0000",
+    "issuer_id": "FOUNDER-0001",
+    "org": "CROC AI"
+  },
+  "keys": [
+    {
+      "kid": "frk-40daa0dd78eeef91",
+      "alg": "Ed25519",
+      "pub": "PXLBovIJXCEgy-G32OtYDdQ-ACAyDW4A84bUv-j0LHU",
+      "status": "active",
+      "fingerprint": "sha256:40daa0dd78eeef91d1237856b40a5bacc3b6fc84f4363e4c6730c160c5e4fcdb",
+      "created": "2026-11-29T04:41:05+01:00"
+    }
+  ],
+  "active_kid": "frk-40daa0dd78eeef91",
+  "fingerprints": {
+    "frk-40daa0dd78eeef91": "sha256:40daa0dd78eeef91d1237856b40a5bacc3b6fc84f4363e4c6730c160c5e4fcdb"
+  },
+  "anchors": {
+    "github_repo": "https://github.com/22yontwo2-oss/croc-ai-trust",
+    "github_keys": "https://raw.githubusercontent.com/22yontwo2-oss/croc-ai-trust/main/keys.json",
+    "github_keys_md": "https://raw.githubusercontent.com/22yontwo2-oss/croc-ai-trust/main/KEYS.md",
+    "github_log": "https://raw.githubusercontent.com/22yontwo2-oss/croc-ai-trust/main/log.jsonl",
+    "dns_name": "_croc-founder.crocnexus.com",
+    "doh_google": "https://dns.google/resolve?name=_croc-founder.crocnexus.com&type=TXT",
+    "doh_cloudflare": "https://cloudflare-dns.com/dns-query?name=_croc-founder.crocnexus.com&type=TXT",
+    "well_known": "https://chat.crocnexus.com/.well-known/croc-founder.json",
+    "platform_founder": "https://chat.crocnexus.com/trust/v1/founder",
+    "note": "well_known 与 platform_founder 同属 chat.crocnexus.com，只作对照，不能单独当作独立锚点。"
+  },
+  "policy": "核验必须至少对照两处互相独立的锚点（本 GitHub 仓库与 DNS TXT）的公钥指纹，二者必须一致。仅信 chat.crocnexus.com 上的公钥或验签接口，不足以构成独立核验。",
+  "signature": {
+    "alg": "Ed25519",
+    "domain": "CROC-FOUNDER-v1\\n",
+    "message": "canonical JSON of statement (sort_keys, separators ,:, UTF-8)"
+  }
+}
