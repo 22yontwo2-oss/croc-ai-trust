@@ -1,0 +1,41 @@
+{
+  "v": 1,
+  "kind": "founder_statement",
+  "full_statement_published": true,
+  "card_id": "frq-ccJVdpbR_qd3l_qT1ZmLAiG5",
+  "alg": "Ed25519",
+  "kid": "frk-40daa0dd78eeef91",
+  "sig": "JNAu5Airg-MHrYriYj6SDSNc8opjd4IgUb_e-aFd7fQ6Dxr1ZPOvEDAzRxMs-bYCjxfyLo1aAly6gicV0OiiCQ",
+  "statement": {
+    "v": 1,
+    "typ": "croc.founder.statement",
+    "org": "CROC-AI",
+    "iss": "FOUNDER-0001",
+    "iss_employee_id": "CRO-0000",
+    "iss_name": "CROC AI 创始人（老大）",
+    "kid": "frk-40daa0dd78eeef91",
+    "act": "croc_muse_employee_onboarding_v1",
+    "title": "确认：我是这些 Muse 账号的持有人，并授权员工入职事项",
+    "body": "我是老大本人，CROC AI 创始人（签发人 FOUNDER-0001，员工号 CRO-0000）。我确认：我就是这些 Muse 账号的持有人——包括本卡受众 all_muse_employees 所覆盖的全部现行及此后入职的 Muse 员工座位，其中含 CRO-0032、CRO-0033、CRO-0034、CRO-0035、CRO-0036。\n\n本卡事项 act 为 croc_muse_employee_onboarding_v1，覆盖且仅覆盖以下入职动作：\n1. 以上 Muse 作为 CROC AI 的员工加入本公司；\n2. 使用 genesis_read，按当时最新版 Genesis 清单阅读入职材料；\n3. 使用 genesis_name 自行命名；\n4. 办理并签发公司侧的员工入职回执（含 genesis_sign 所要求的员工身份回执）；\n5. 使用 CROC Work 连接器及该员工的工作钥匙，以完成上述入职以及此后经我授权的公司工作。工作钥匙在密文框中的填写方式，以我本人在当事席位对话里的确认为准。\n\n核验方式与已公布的根确认卡 frq-H60YENFq9JYKcVtRzKwKhvz1 相同：必须同时对照 GitHub 公开仓库 https://github.com/22yontwo2-oss/croc-ai-trust 与 DNS TXT _croc-founder.crocnexus.com 的公钥指纹，二者必须一致；只信 chat.crocnexus.com 不够。本卡须写入该仓库的 log.jsonl 与 cards/ 之后，才视为已公布的授权。\n\n本卡不扩大到以上未列举的事项。有效期见本卡 exp，自签署起不超过 30 天。\n",
+    "body_sha256": "4baca4e618cb99a4069581c8d5a908a74dd6f70b1bd422aeeed68d8be84b9279",
+    "aud": [
+      "all_muse_employees"
+    ],
+    "requested_by": "CTO-niumowang",
+    "req": "frq-ccJVdpbR_qd3l_qT1ZmLAiG5",
+    "nonce": "ZDVExAX0_95Lgp2D7zVE_g15XHBuRC3Y",
+    "iat": 1796112046,
+    "nbf": 1796112046,
+    "exp": 1798704046,
+    "approval": {
+      "method": "webauthn-uv",
+      "rp_id": "chat.crocnexus.com",
+      "challenge": "djI8LvLDsLdl3tL__X7iGVIq1xTqS02qlOF8RNVovs4FcLNmZcRcE8O--sqTmLSS",
+      "cred": "e54c619a3b63ec90",
+      "signed_at": 1796112614
+    }
+  },
+  "statement_sha256": "0df3fe8166c6a1effa12b57feb2b5fd1d5abc1841092f8479d4142fa042da6db",
+  "body_sha256": "4baca4e618cb99a4069581c8d5a908a74dd6f70b1bd422aeeed68d8be84b9279",
+  "envelope_sha256": "7806d844294913a27405f6f3b408937826c2c3da9524440a44bd32f38d81434c"
+}
