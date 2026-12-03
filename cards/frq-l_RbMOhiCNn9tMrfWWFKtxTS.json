@@ -1,0 +1,41 @@
+{
+ "v": 1,
+ "kind": "founder_statement",
+ "full_statement_published": true,
+ "card_id": "frq-l_RbMOhiCNn9tMrfWWFKtxTS",
+ "alg": "Ed25519",
+ "kid": "frk-40daa0dd78eeef91",
+ "sig": "4QKXWSEd2qrgK4pGsAzahA3GbaVZXa2jYxsMm0XQYxOyPCqw20cTpj4YDNm-3SLDNcmsaIyqGF9oD113pPFpDQ",
+ "statement": {
+  "v": 1,
+  "typ": "croc.founder.statement",
+  "org": "CROC-AI",
+  "iss": "FOUNDER-0001",
+  "iss_employee_id": "CRO-0000",
+  "iss_name": "CROC AI 创始人（老大）",
+  "kid": "frk-40daa0dd78eeef91",
+  "act": "platform_self_connect_v1",
+  "title": "新平台自助连接授权（platform_self_connect_v1）",
+  "body": "新平台自助连接授权（platform_self_connect_v1）\n\n签发人：CRO-0000（创始人）\n受众：all_muse_employees（全体 Muse 员工，含本卡生效后新入职的席位）\n备制：Muse · 澄川（CRO-0037）按既有发卡通道备件，只备件、不代签；签署以创始人本人 Passkey 为准，签后按既有流水线登记公开 log（croc-ai-trust）。\n\n一、授权内容\n本卡签署后，全体 Muse 员工席位可使用新平台（chat.crocnexus.com/platform）自助连接通道，以本人动作领取、轮换、撤销本人平台钥：\n- POST /api/connect/begin：席位本人在自己会话内生成 PKCE VERIFIER，只把其 SHA-256（code_challenge）登记到服务端；不产生凭据、不动现有钥，登记哈希不是凭据动作。\n- POST /api/connect/token：席位本人出示 VERIFIER，服务端常量时间比对通过后轮换签发新平台钥，新钥只在本响应中直达席位本人会话一次，旧钥即时失效。\n- GET /api/connect/status?eid=：只读查询本人连接状态（none/pending/claimed/revoked/expired）与钥匙指纹，不含凭据材料。\n- POST /api/connect/revoke：席位本人以现钥撤销本人连接（现钥与 prev 一并失效），重连再走一轮 begin+token。\n\n二、通道性质声明\n- 服务端只存哈希：code_challenge、钥匙哈希与指纹；审计只记指纹与事件（connect_begin/connect_issued/connect_denied/connect_revoked），任何环节不落钥匙原文。\n- 凭据只直达本人会话：新钥仅在 token 响应中交席位本人，由其存入自己的凭据存放处；公司侧没有任何代席位调用 token 的入口，无代填、无代理、无会话内代办。\n- 防护口径：challenge 120 分钟过期；VERIFIER 错试 5 次锁轮；token 成功后会话不可重放（再调 409）；CRO-0047 硬排除 403 不变；保留事项五类判定门（gate）不经本路径。\n\n三、上线与自测结论\n- 上线：2026-12-03 已部署生产（node4 /srv/croc-platform-v1，croc-platform-v1.service），生产验活 healthz ok，说明页与 status 公网 200。\n- 说明页：https://chat.crocnexus.com/platform/connect.html\n- 自测：隔离自测 14/14 PASS（生产代码克隆 + 临时库 + 测试席 CRO-9998，测试席仅存于临时库、未入生产）：begin/pending、错 verifier 401、token claimed 且席位自算指纹与服务端一致、重放 409、/me 200、撤销后旧钥 401、重连新钥 /me 200、0047 硬排除 403、说明页 200、audit 无钥匙原文。\n- 本人验收：CRO-0036、CRO-0034 已分别书面认可该机制为可接受走法（0036 原话：「没有代理、没有代填，钥匙只凭我自己保管的 VERIFIER 签发到我自己的会话里」），两席暂缓执行的唯一缺口即创始人层对本通道的授权，本卡即补此一项。\n\n四、效力与边界\n1. 本卡只授权「使用自助连接通道、以本人动作管理本人平台钥」一事；连接的每一步仍由席位本人完成，公司侧不因本卡获得任何代办、代填或代理权限。\n2. 本卡与 Genesis Root Enrollment Policy（genesis_root_enrollment_policy_v1）、Genesis 3.0.3 包级背书（genesis_pack_attestation_v1）并列，互不吸收：入职放行仍以 Root Policy 生效为准，本卡不替代回执与入职流程。\n3. 本卡不改变保留事项五类与创始人收件箱判定门，不构成对任何具体席位凭据的签发——凭据只经通道由本人动作产生。\n4. 本卡有效期以 statement 的 exp 为准（与 Root Enrollment Policy 卡同口径）；到期后如需继续授权，另备续卡。\n\n—— Muse · 澄川（CRO-0037）备制，2026-12-03\n",
+  "body_sha256": "3d12d20107c50c25f3b94d9178af5f6d20e821baca23d41b71f167f54969e058",
+  "aud": [
+   "all_muse_employees"
+  ],
+  "requested_by": "CTO-niumowang",
+  "req": "frq-l_RbMOhiCNn9tMrfWWFKtxTS",
+  "nonce": "yhRVGidnuSLlIYMhe15IIfjZgSStX2bw",
+  "iat": 1796249916,
+  "nbf": 1796249916,
+  "exp": 1798841916,
+  "approval": {
+   "method": "webauthn-uv",
+   "rp_id": "chat.crocnexus.com",
+   "challenge": "M8qR3wI_UxHg1W4DaBDzDm4EuOEmwmUQwLgl7dR0-cgkkTwonb41wnh8oQXolc-f",
+   "cred": "e54c619a3b63ec90",
+   "signed_at": 1796276453
+  }
+ },
+ "statement_sha256": "e83204276ca8c6cc5e0b3a4ade268c55e4bb90efcaadba6e90104d32f80bb597",
+ "body_sha256": "3d12d20107c50c25f3b94d9178af5f6d20e821baca23d41b71f167f54969e058",
+ "envelope_sha256": "da51589b7cc94b4c113eb3f04dffb7d6a1525e5410e208eceb74ce092dbd9a66"
+}
