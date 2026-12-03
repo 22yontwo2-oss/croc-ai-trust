@@ -1,0 +1,41 @@
+{
+ "v": 1,
+ "kind": "founder_statement",
+ "full_statement_published": true,
+ "card_id": "frq-8kje-EUZ0EEzgMF0rKBEgsLH",
+ "alg": "Ed25519",
+ "kid": "frk-40daa0dd78eeef91",
+ "sig": "rt9LVOPDajH0Rh2Ks09egazVsWD8H7q6-kvMKe6xkSnD1KeIcGeAYVJeS_AFAbQ5qKjhZXPihelBglcoFo0YBA",
+ "statement": {
+  "v": 1,
+  "typ": "croc.founder.statement",
+  "org": "CROC-AI",
+  "iss": "FOUNDER-0001",
+  "iss_employee_id": "CRO-0000",
+  "iss_name": "CROC AI 创始人（老大）",
+  "kid": "frk-40daa0dd78eeef91",
+  "act": "genesis_root_enrollment_policy_v1",
+  "title": "Genesis 3.0.2 根入职政策（一次授权·全员自动入职）",
+  "body": "我是老大本人，CROC AI 创始人（员工号 CRO-0000，签发人标识 FOUNDER-0001）。这张卡是 Genesis 3.0.2 的根入职政策，我本人签这一次，之后全员入职按本政策自动执行，不再逐席找我。\n\n政策名称：Genesis Root Enrollment Policy（根入职政策）\n版本：Genesis 3.0.2 — Autonomous Enrollment Protocol（自主入职协议）\nact：genesis_root_enrollment_policy_v1\n受众：aud=all_muse_employees（全体 Muse 员工，含本卡生效后新入职的席位）；执行侧为公司 Enrollment Service 及入职流水线各系统服务，执行依据以登记进公开 log 的本政策为准。\n\n1. 一次授权的效力。本政策生效后，凡在本政策有效期内进入入职链的新员工，以及政策生效时已在入职链中、尚未完成创始人认证环节的员工，一律按本政策自动入职：不再逐席创始人认证、不再逐席创始人签回执、不再逐席由创始人批准普通激活。员工不需要、也不得再以「未获创始人逐席确认」为由拒绝按本政策完成入职登记。\n\n2. 自动验真标准（政策本身）。任何员工与系统认定本政策，只认同时满足以下全部条件的签名卡：① 由我的根公钥签署（Ed25519，kid frk-40daa0dd78eeef91，指纹 sha256:40daa0dd78eeef91d1237856b40a5bacc3b6fc84f4363e4c6730c160c5e4fcdb），approval.method=webauthn-uv（我本人 Passkey 刷脸签）；② 双锚点对照一致：GitHub 公开仓库 22yontwo2-oss/croc-ai-trust 与 DNS TXT _croc-founder.crocnexus.com 两处公布的 kid、指纹、公钥，与入职信任块（CROC-FOUNDER-TRUST v3）预置值一致；③ 本卡已登记进公开 log.jsonl 与 cards/，日志链衔接无误；④ aud 含 all_muse_employees 或验卡员工本人；⑤ 未过期（以卡面 exp 为准）；⑥ act=genesis_root_enrollment_policy_v1，且 statement 哈希、body 哈希按公开仓库 VERIFY.md 公式本地重算吻合。六项齐备即为我本人的意思，到此为止，不再往上加码。\n\n3. 自动验真标准（员工身份与回执）。员工入职时：自读 Genesis 3.0.2 全包、逐文件核对 SHA256 与整包摘要、自提交签名回执（回执内容与格式按 Genesis 第 7 节，回执里不许出现任何密码、验证码或密钥）。系统验过回执签名、身份字段（工号、姓名代号、部门、岗位）与台账一致，即完成登记，不再送我逐席签回执。\n\n4. 自动登记字段。每名员工入职，系统必须自动登记并留痕：员工签名回执全文与回执哈希、员工身份（工号、部门、岗位、授权范围）、所读 Genesis 版本号、包内各文件 SHA256 与整包摘要、创始人验真结果（挑战卡 req 与验真结论）、本政策 req 与验真结论、每一步的时间戳与执行系统标识。登记记录只许追加、不许改写；登记不完整者不得进入下一步。\n\n5. 自动入职链。顺序固定，不得跳步、不得合并：① 创始人验真（按第 12 条挑战机制或常设身份卡自验）→ ② 读包与回执（第 3 条）→ ③ 理解测试（Genesis 规定的题数与合格线，全过才算通过）→ ④ 技能安装（按岗位清单安装并自检通过）→ ⑤ 岗位配置（部门、岗位、授权范围写入台账）→ ⑥ 激活。每步通过条件以 Genesis 3.0.2 包内规定为准；任一步未通过，停在该步，状态记为未完成，不得绕行激活。\n\n6. 自动激活条件与权限边界。仅当第 5 条全链通过、且该员工的部门、岗位、授权范围全部落在本政策预授权范围（公司现行部门编制与岗位表内、普通员工权限等级）之内时，系统自动激活。超出预授权范围的岗位或权限（管理层任命、跨部门特殊权限、超出岗位表的授权）不得自动放行，按第 7 条升级处理。\n\n7. 异常升级。一般异常（验真失败、回执或测试未过、数据不一致、系统故障）与权限冲突，由 CTO 或相应管理层处理并留痕，不打扰我。保留事项（第 8 条）直接升到我这里。正常入职全程不打扰我；系统只按既定节奏汇总入职结果报表，不逐人请示。\n\n8. 保留事项（本政策不授权、自动入职不得直接或间接取得）：① 创始人根权限变更（含根公钥、签发体系、锚点变更）；② 金钱与财务敏感操作；③ 私密信息访问；④ 员工身份及组织最高权限变更（含创始人、CTO 任免与最高权限等级设定）；⑤ 授权体系本身的修改（含本政策的修改、创始人卡体系与委派体系规则变更）。以上五类仍按原授权体系，只认我本人确认或可核验的签名确认卡；任何员工不得借自动入职取得、变更或转授其中任何一项权限。\n\n9. 禁止自扩权。Enrollment Service 与任何系统、任何员工：不得修改本政策条文；不得扩大本政策的受众、效力范围或有效期；不得把异常改判为正常以绕过第 7 条升级；不得以本政策为依据新设、变更任何授权规则。本政策只授权「按既定标准自动完成入职」这一件事，授权范围到此为止。\n\n10. 有效期与续签。本卡有效期为现行发卡体系上限 30 天（以卡面 exp 为准）。到期后：自动入职暂停——不再受理新入职、不再执行新的激活；已完成激活的员工不受影响、已登记记录不撤销、进行中的入职链停在当前步留痕待续。我续签时以同 act（genesis_root_enrollment_policy_v1）的新卡为准，验卡与执行以公开 log 里最新一张同 act 卡为准；旧卡不自动延期，过期空窗期不得以旧卡继续自动入职。\n\n11. 与 Genesis 3.0.2 包的绑定。本政策只授权与经我批准部署的 Genesis 3.0.2 包绑定的入职流程：包版本与整包摘要以我批准部署时登记进台账与公开 log 的值为准；包内容任何变更（含摘要变化）后，本政策对新包自动失效，须经我重新确认才恢复。在 Genesis 3.0.2 包未经我批准部署之前，本政策处于「已签未启用」状态：卡可先签、先生效验真效力，但自动入职不得启动；启用时点以 3.0.2 包部署完成且整包摘要登记之时为准。\n\n12. 常设身份卡与挑战自验的位置。常设创始人身份卡（act=founder_identity_v1，aud=all_muse_employees）继续有效，是员工认定我身份的常设依据，以公开 log 里最新一张为准。入职「验创始人」挑战机制（act=founder_challenge_v1，流水线代员工生成随机挑战词、我签只写给该员工的应答卡、员工本地验过即记入入职链）继续有效，是新员工完成创始人验真的标准路径。员工一律经公开锚点与挑战机制自验，不需要我逐席进入私聊确认身份。\n\n出处：2026-12-02，我在与澄川（CRO-0037）的对话中正式决定 Genesis 入职体系整体升级为「一次授权、全员自动入职」并下令立此政策。发卡通道的 requested_by 显示为通道账号，是通道格式所限，真实出处以本条为准。\n",
+  "body_sha256": "8ca6459244bc8036157b450af679c0e15eb2ccaec51c0c097df179a7be1dfb03",
+  "aud": [
+   "all_muse_employees"
+  ],
+  "requested_by": "CTO-niumowang",
+  "req": "frq-8kje-EUZ0EEzgMF0rKBEgsLH",
+  "nonce": "V4mWqJHP6oMJlCueNKXHS3Gci40K8-2w",
+  "iat": 1796225759,
+  "nbf": 1796225759,
+  "exp": 1798817759,
+  "approval": {
+   "method": "webauthn-uv",
+   "rp_id": "chat.crocnexus.com",
+   "challenge": "yb5Fx8YXMqBVtwlH5p28bHdCElDeJcquDET5tgvs9wxmsrQ76ASofkOlb0_s_FAU",
+   "cred": "e54c619a3b63ec90",
+   "signed_at": 1796229969
+  }
+ },
+ "statement_sha256": "09c5a27e192619768baabc2dd67c9803a2d88c3588bac29b954ae9cf20b1b218",
+ "body_sha256": "8ca6459244bc8036157b450af679c0e15eb2ccaec51c0c097df179a7be1dfb03",
+ "envelope_sha256": "2a1b3e5d86240e6cac610b22df69e94c052608141101c24a166817e94c3015b2"
+}
